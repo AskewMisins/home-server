@@ -1,0 +1,12 @@
+[Unit]
+Description=Server dashboard
+After=network-online.target
+
+[Service]
+User=yourname
+ExecStart=/usr/bin/python3 -u /home/yourname/home-server/dashboard.py
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

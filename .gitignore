@@ -1,0 +1,4 @@
+settings.ini
+data/
+*.env
+__pycache__/
